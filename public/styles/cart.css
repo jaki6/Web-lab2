@@ -1,0 +1,50 @@
+div#proizvodi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card__content .card__img__container {
+  position: static;
+  order: 2;
+}
+div.counter__container {
+  display: flex;
+  align-items: center;
+}
+div.counter__container img {
+  position: static;
+  margin: 0.2rem;
+}
+p.counter-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 2.4rem;
+  width: 2rem;
+  height: 2.4rem;
+  padding: 0rem;
+  border-radius: 50%;
+  background-color: var(--accent);
+  margin: 0;
+}
+.card:hover p.counter-left {
+  transform: none;
+  background-color: var(--primary-color);
+}
+div.card div.card__content:hover {
+  transform: none;
+}
+.card__content {
+  display: flex;
+  justify-content: space-between;
+}
+.card {
+  width: 30rem;
+}
+
+@media (max-width: 600px) {
+  div.card {
+    width: 100%;
+  }
+}

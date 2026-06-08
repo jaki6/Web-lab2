@@ -1,0 +1,6 @@
+.category__wrapper {
+  margin: 0.5rem;
+  padding: 1%;
+  background-color: var(--primary-color-a);
+  height: auto;
+}

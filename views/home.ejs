@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Web shop</title>
+    <meta content="Jakov Salmic" name="author" />
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+
+    <link href="styles/main.css" rel="stylesheet" />
+    <link href="styles/layout/main-layout.css" rel="stylesheet" />
+    <link href="styles/components/card.css" rel="stylesheet" />
+    <link href="styles/components/kategorije.css" rel="stylesheet" />
+    <link href="styles/layout/kategorije-layout.css" rel="stylesheet" />
+    <script defer src="/scripts/utils.js"></script>
+    <script defer src="/scripts/app.js"></script>
+</head>
+
+<body>
+<div id="main-container">
+    <%- include('partials/header'); %>
+    <div id="middle-wrapper">
+        <div class="category__wrapper">
+            <ul class="category__list" id="kategorije">
+                <% categories.forEach(function(cat){ %>
+                    <li<% if (typeof active_cat !== 'undefined' && cat.name === active_cat) { %> class="active"<% } %>><a href="#"><%= cat.name %></a></li>
+                <% }) %>
+            </ul>
+        </div>
+        <div class="main__wrapper">
+            <div id="naslov">
+                <div id="naslovna-slika"></div>
+                <h1>Naslov</h1>
+            </div>
+            <div id="proizvodi">
+  <% const category = categories.find(x => x.name == active_cat) %>
+  <% category.products.forEach(function(product){ %>
+    <%- include('partials/card', {product: product, category: active_cat}); %>
+  <% }) %>
+</div>
+
+        </div>
+    </div>
+    <%- include('partials/footer'); %>
+</div>
+</body>
+</html>

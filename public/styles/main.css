@@ -1,0 +1,194 @@
+/*div {
+  border-radius: 1%;
+  border-style: double;
+  border-color: black;
+  min-width: 10%;
+  min-height: 10px;
+}*/
+
+@font-face {
+  font-family: Faster One;
+  src: url(../assets/fonts/FasterOne-Regular.ttf);
+}
+:root {
+  --primary-color: #202020;
+  --primary-color-a: rgb(0 0 0 / 0.5);
+  --secondary-color: #f6eded;
+  --secondary-color-a: rgb(255 255 255 / 0.5);
+  --text-color: #dfdfdf;
+  --accent: #1a52cb;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-color) url("../assets/images/background.jpg") no-repeat center center / cover fixed;
+}
+
+li.active{
+  background: var(--accent) !important;
+}
+#naslov{
+  margin-bottom: 2rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#naslovna-slika{
+  width: 100%;
+  height: 15rem;
+  overflow: hidden;
+}
+#naslovna-slika img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+#naslovna-slika::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--primary-color-a);
+}
+
+#naslov h1 {
+  position: absolute;
+  margin: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  font-family: "Faster One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--secondary-color);
+  font-size: 3rem;
+}
+p{
+  color: var(--text-color);
+}
+body::selection {
+  background: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+
+
+
+@media (max-width: 600px) {
+  #middle-wrapper {
+    margin: 0;
+    flex-direction: column;
+  }
+  div.category__wrapper {
+    margin: 1%;
+    height: auto;
+    box-sizing: border-box;
+  }
+  ul.category__list {
+    height: auto;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: 1%;
+    box-sizing: border-box;
+    padding: 0;
+
+  }
+  ul.category__list li {
+    flex: 30%;
+    margin: 2%;
+    padding: 2%;
+  }
+  div.main__wrapper {
+    margin: 1%;
+    box-sizing: border-box;
+  }
+}
+
+#kosara{
+  display: flex;
+  justify-content: space-evenly;
+}
+#kosara a:last-child {
+  filter: invert(1);
+}
+#kosara a {
+  position: relative;
+  width: 3rem;
+}
+#kosara a img {
+  display: block;
+  width: 3rem;
+  margin: 20% 0;
+}
+.counter {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  margin: 0;
+  padding: 0.4rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background-color: var(--primary-color-a);
+  color: var(--text-color);
+}
+#cart .counter {
+  transition: all 0.2s;
+  margin: 20% 0;
+  transform: translate(25%, 25%);
+  background-color: var(--primary-color);
+}
+#cart:hover .counter {
+  background-color: var(--accent);
+}
+.button {
+  transition: all 0.2s;
+  bottom: 0;
+  position: absolute;
+  height: 2.4rem;
+  width: 2.4rem;
+  margin: 3%;
+  border-radius: 50%;
+}
+.btn-right {
+  opacity: 0;
+  right: 0;
+  transform: translate(-2rem, 0);
+}
+.btn-left {
+  transform: translate(2rem, 0);
+  opacity: 0;
+  left: 0;
+}
+.card:hover .button{
+  transform: translate(0, 0);
+  opacity: 1;
+}
+#logo a{
+  display: block;
+  position: relative;
+  width: 3rem;
+}
+#logo img {
+  width: 100%;
+  margin: 20% 0;
+  /*filter: invert(0.5);*/
+  background-color: var(--secondary-color);
+  border-radius: 50%;
+}
+
+div.vertical {
+  flex-direction: column;
+}
+
+
+#footer {
+  background-color: var(--primary-color-a);
+  padding: 2%;
+  box-sizing: border-box;
+}

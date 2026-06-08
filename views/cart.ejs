@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Web shop</title>
+    <meta content="Jakov Salmic" name="author" />
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+
+    <link href="styles/main.css" rel="stylesheet" />
+    <link href="styles/layout/main-layout.css" rel="stylesheet" />
+    <link href="styles/components/card.css" rel="stylesheet" />
+    <link href="styles/components/kategorije.css" rel="stylesheet" />
+    <link href="styles/layout/kategorije-layout.css" rel="stylesheet" />
+    <link href="styles/cart.css" rel="stylesheet" />
+    <script src="/scripts/utils.js" defer></script>
+    <script src="/scripts/cart.js" defer></script>
+</head>
+
+<body>
+<div id="main-container">
+    <div class="top__wrapper">
+        <div id="logo"><a href="/home"><img src="assets/images/monkeLogo.png"></a></div>
+        <div id="kategorija"><p>Cart</p></div>
+        <div id="kosara">
+            <a id="cart" href="/cart">
+                <img src="assets/images/cart.svg" />
+            </a>
+            <a href="#">
+                <img src="assets/images/search.png" />
+            </a>
+        </div>
+    </div>
+    <div id="middle-wrapper">
+        <div class="main__wrapper">
+            <div id="naslov">
+                <div id="naslovna-slika"></div>
+                <h1>Naslov</h1>
+            </div>
+            <div id="proizvodi">
+            </div>
+        </div>
+    </div>
+    <div id="bottom-wrapper">
+        <footer id="footer">
+            <a href="#">Kontakt</a>
+            <a href="#">Newsletter</a>
+            <a href="#">Pretplati se</a>
+        </footer>
+    </div>
+</div>
+</body>
+</html>
